@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="77.547165mm"
+   height="82.368843mm"
+   viewBox="0 0 77.547165 82.368843"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (1:1.4.2+202505120737+ebf0e940d0)"
+   sodipodi:docname="pacman_front.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:inkstitch="http://inkstitch.org/namespace">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="3.0289001"
+     inkscape:cx="159.79398"
+     inkscape:cy="84.188976"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <metadata
+     id="metadata4">
+    <inkstitch:min_stitch_len_mm>0.1</inkstitch:min_stitch_len_mm>
+    <inkstitch:collapse_len_mm>3</inkstitch:collapse_len_mm>
+    <inkstitch:inkstitch_svg_version>3</inkstitch:inkstitch_svg_version>
+  </metadata>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-70.4862, -53.2883)">
+    <path
+       style="fill:none;stroke:#c5a658;stroke-width:2"
+       id="path1"
+       sodipodi:type="arc"
+       sodipodi:cx="112.01859"
+       sodipodi:cy="94.473106"
+       sodipodi:rx="40.531765"
+       sodipodi:ry="40.182354"
+       sodipodi:start="0.68239008"
+       sodipodi:end="5.7370327"
+       sodipodi:arc-type="slice"
+       d="M 143.47398,119.8141 A 40.531765,40.182354 0 0 1 97.163326,131.85935 40.531765,40.182354 0 0 1 71.580828,91.738052 40.531765,40.182354 0 0 1 102.42279,55.433089 40.531765,40.182354 0 0 1 146.65417,73.602256 l -34.63558,20.87085 z" />
+    <path
+       style="fill:#f4f4f4;stroke:#f4f4f4;stroke-width:1;stroke-dasharray:none"
+       id="path3"
+       sodipodi:type="arc"
+       sodipodi:cx="114.63918"
+       sodipodi:cy="75.080757"
+       sodipodi:rx="5.9929886"
+       sodipodi:ry="6.1147056"
+       sodipodi:start="5.2185345"
+       sodipodi:end="0.017453293"
+       sodipodi:arc-type="slice"
+       d="m 117.54464,69.732715 a 5.9929886,6.1147056 0 0 1 3.08662,5.454758 l -5.99208,-0.106716 z" />
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:1;stroke-dasharray:none"
+       id="path2"
+       sodipodi:type="arc"
+       sodipodi:cx="114.63918"
+       sodipodi:cy="75.080757"
+       sodipodi:rx="5.9929886"
+       sodipodi:ry="6.1147056"
+       sodipodi:start="0.02911759"
+       sodipodi:end="5.2242385"
+       sodipodi:arc-type="slice"
+       d="m 120.62963,75.258777 a 5.9929886,6.1147056 0 0 1 -4.54903,5.757188 5.9929886,6.1147056 0 0 1 -6.65732,-2.923957 5.9929886,6.1147056 0 0 1 0.97173,-7.328369 5.9929886,6.1147056 0 0 1 7.17948,-1.013928 l -2.93531,5.331046 z" />
+    <path
+       style="fill:none;stroke:#d1c579;stroke-width:1"
+       d="m 93.285318,58.704182 c 21.139412,-10.132941 38.697352,0.786177 38.697352,0.786177"
+       id="path5"
+       sodipodi:nodetypes="cc"
+       inkstitch:satin_column="False"
+       inkstitch:repeats="3" />
+    <path
+       id="path4"
+       style="fill:none;stroke:#bf3c28;stroke-width:2"
+       d="M 77.757993,115.94363 C 73.266477,108.89954 70.979655,100.4738 71.580828,91.738052 72.783175,74.26655 85.260573,59.579042 102.42279,55.433089 c 17.16222,-4.145954 35.05643,3.20455 44.23138,18.169167 l -34.63558,20.87085 31.45539,25.340994 c -11.14005,13.59058 -29.87545,18.4636 -46.310654,12.04525"
+       sodipodi:nodetypes="csscccc"
+       inkstitch:satin_column="False"
+       inkstitch:bean_stitch_repeats="3" />
+  </g>
+</svg>

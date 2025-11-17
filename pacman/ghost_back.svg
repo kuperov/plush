@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="84.416512mm"
+   height="86.112228mm"
+   viewBox="0 0 84.416512 86.112228"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (1:1.4.2+202505120737+ebf0e940d0)"
+   sodipodi:docname="ghost_back.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:inkstitch="http://inkstitch.org/namespace">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.75722503"
+     inkscape:cx="217.90088"
+     inkscape:cy="242.9925"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <metadata
+     id="metadata1">
+    <inkstitch:min_stitch_len_mm>0.1</inkstitch:min_stitch_len_mm>
+    <inkstitch:collapse_len_mm>3</inkstitch:collapse_len_mm>
+    <inkstitch:inkstitch_svg_version>3</inkstitch:inkstitch_svg_version>
+  </metadata>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-47.625, -84.1375)">
+    <path
+       style="fill:none;fill-opacity:1;stroke:#490957;stroke-width:1.85493"
+       d="m 122.73955,165.00177 c -2.2324,-2.37626 -5.19512,-4.32049 -6.58381,-4.32049 -1.38872,0 -4.32678,1.94423 -6.52903,4.32049 -2.20225,2.37628 -5.07221,4.32049 -6.37767,4.32049 -1.30545,0 -4.20005,-1.94421 -6.43244,-4.32049 -5.12852,-5.45905 -8.69708,-5.45905 -13.82558,0 -2.23239,2.37628 -5.34315,4.32049 -6.9128,4.32049 -1.56964,0 -4.68038,-1.94421 -6.91278,-4.32049 -5.2144,-5.55046 -9.24253,-5.47137 -13.4201,0.26351 -2.1832,2.99706 -4.1143,4.10495 -5.57814,3.20026 -1.71842,-1.06204 -1.98989,-5.64313 -1.16773,-19.70571 1.29797,-22.20092 4.51062,-35.17057 11.543,-46.59965 16.61332,-27.00011 51.92446,-21.0074 63.7396,10.81736 4.04889,10.90591 8.20563,44.78534 6.38488,52.03978 -1.3577,5.4095 -2.83355,5.40661 -7.9274,-0.0148 z"
+       id="path10"
+       sodipodi:nodetypes="cssssssssssssscc"
+       inkstitch:satin_column="False"
+       inkstitch:running_stitch_length_mm="20" />
+    <g
+       inkscape:label="Ink/Stitch Lettering"
+       transform="matrix(0.264583,0,0,0.264583,80.68153,141.359)"
+       inkstitch:lettering="{&quot;text&quot;: &quot;R&quot;, &quot;text_align&quot;: 0, &quot;back_and_forth&quot;: false, &quot;font&quot;: &quot;barstitch_bold&quot;, &quot;scale&quot;: 100, &quot;trim_option&quot;: 0, &quot;use_trim_symbols&quot;: false, &quot;color_sort&quot;: 0}"
+       id="g25"
+       style="fill:none;stroke:#f4f4f4">
+      <g
+         inkscape:label="Barstitch Bold scale 100%"
+         id="g24"
+         style="fill:none;stroke:#f4f4f4">
+        <g
+           inkscape:label="R"
+           inkstitch:letter-group="line"
+           id="g23"
+           style="fill:none;stroke:#f4f4f4">
+          <g
+             inkscape:label="R"
+             inkstitch:letter-group="word"
+             id="g22"
+             style="fill:none;stroke:#f4f4f4">
+            <g
+               inkscape:label="R"
+               id="g21"
+               inkstitch:letter-group="glyph"
+               style="fill:none;stroke:#f4f4f4">
+              <path
+                 style="fill:none;fill-rule:evenodd;stroke:#f4f4f4;stroke-width:1px;stroke-dasharray:3, 1"
+                 d="m 15.944,-1.22728 1.445,-38.60292 18.4548,-0.963 6.32,9.1887 -3.5624,-10.1265 5.6463,9.8625 -0.1935,-10.3511 5.6462,10.5363 -0.1934,-11.0249 3.6249,10.0871 -1.541,-10.1265 -32.347,1.106 12.1014,1.654 -12.6041,-4.6347 12.9998,-1.0411 -12.8287,-1.4904 12.1014,-1.2657 -11.4811,-1.4903 11.4276,-0.8166 -11.9304,-0.3674 -0.2024,-27.164 11.294,-0.8213 -11.1653,-2.6181 10.3958,-1.9443 -10.2671,-1.4951 10.6203,-2.3935 -10.4915,-1.0459 10.8449,-2.8427 -10.7163,-0.5967 c -9.69315,28.3053 -9.173,60.8947 -12.04044,90.78812"
+                 id="path13"
+                 inkstitch:running_stitch_length_mm="2.0"
+                 inkstitch:min_stitch_length_mm=".5"
+                 inkstitch:min_jump_stitch_length_mm="2"
+                 sodipodi:nodetypes="cccccccccccccccccccccccccccccc" />
+              <path
+                 id="path14"
+                 style="display:inline;fill:none;stroke:#f4f4f4;stroke-width:1px"
+                 d="M 5.78995,-1.22728 V -91.2273 M 23.79,-1.22728 V -91.2273 M 0,-63.4245 h 28.5729"
+                 sodipodi:nodetypes="cccc"
+                 inkstitch:satin_column="True"
+                 inkstitch:contour_underlay="True"
+                 inkstitch:pull_compensation_mm="0.3"
+                 inkstitch:reverse_rails="none"
+                 inkstitch:split_method="staggered"
+                 inkstitch:min_jump_stitch_length_mm="2"
+                 inkstitch:min_stitch_length_mm=".5"
+                 inkstitch:start_at_nearest_point="False"
+                 inkstitch:end_at_nearest_point="False" />
+              <path
+                 id="path15"
+                 style="display:inline;fill:none;stroke:#f4f4f4;stroke-width:1px"
+                 d="m 23.79,-93.1171 h 19.9999 c 5.3333,0 10.1667,3.0564 14.5,5.3898 4.3333,2.3333 7.5001,5.6666 9.5001,10 2,4.3333 3,8.8333 3,13.5 0,6 -1.3333,11 -4,15 -2.1343,3.2014 -5.0748,5.8616 -8.9654,7.6826 -1.4187,0.6641 -2.8315,1.1953 -4.2444,1.6202 M 23.79,-77.1171 h 17.9999 c 3.3333,0 6,2.8898 8,4.8898 2,2 3,4.6666 3,8 0,3.3333 -1,6.1666 -3,8.5 -1.1495,1.341 -2.8581,2.2967 -4.5416,2.867 m 4.5568,-10.6431 H 74.5893 M 35.5252,-74.1998 35.2327,-97.0165 v 0.1463 m 11.4083,24.5718 20.9154,-15.2227"
+                 sodipodi:nodetypes="cssssssccsssscccccccc"
+                 inkstitch:satin_column="True"
+                 inkstitch:contour_underlay="True"
+                 inkstitch:pull_compensation_mm="0.3"
+                 inkstitch:reverse_rails="none"
+                 inkstitch:split_method="staggered"
+                 inkstitch:min_jump_stitch_length_mm="2"
+                 inkstitch:min_stitch_length_mm=".5"
+                 inkstitch:start_at_nearest_point="False"
+                 inkstitch:end_at_nearest_point="False" />
+              <path
+                 d="m 44.6344,-53.8135 -5.8773,7.208 -14.9671,-4.11"
+                 style="fill:none;stroke:#f4f4f4;stroke-width:1px;stroke-dasharray:3, 1"
+                 inkstitch:running_stitch_length_mm="2.0"
+                 inkstitch:running_stitch_tolerance_mm="0.2"
+                 id="path16"
+                 sodipodi:nodetypes="ccc"
+                 inkstitch:min_stitch_length_mm=".5"
+                 inkstitch:min_jump_stitch_length_mm="2" />
+              <path
+                 id="path17"
+                 style="display:inline;fill:none;stroke:#f4f4f4;stroke-width:1px"
+                 d="m 23.79,-52.2273 h 17.9999 c 0.9812,0 2.2129,-0.211 3.4584,-0.6329 M 23.79,-38.2273 h 11.9999 c 6.2266,0 12.0105,0.0409 17.7903,-1.6972 m -27.5801,-16.2384 0.1577,19.1149"
+                 sodipodi:nodetypes="csccsccc"
+                 inkstitch:satin_column="True"
+                 inkstitch:contour_underlay="True"
+                 inkstitch:pull_compensation_mm="0.3"
+                 inkstitch:reverse_rails="none"
+                 inkstitch:split_method="staggered"
+                 inkstitch:min_jump_stitch_length_mm="2"
+                 inkstitch:min_stitch_length_mm=".5"
+                 inkstitch:start_at_nearest_point="False"
+                 inkstitch:end_at_nearest_point="False" />
+              <path
+                 d="m 54.1942,-38.9713 -2.2395,-0.7712"
+                 style="fill:none;stroke:#f4f4f4;stroke-width:1px;stroke-dasharray:3, 1"
+                 inkstitch:running_stitch_length_mm="2.0"
+                 inkstitch:running_stitch_tolerance_mm="0.2"
+                 id="path18" />
+              <path
+                 id="path19"
+                 style="display:inline;fill:none;stroke:#f4f4f4;stroke-width:1px"
+                 d="M 53.4594,-39.8884 70.3863,-6.03428 M 36.3329,-38.2272 52.0515,-5.20428 M 38.6852,-23.4853 h 27.6164"
+                 inkstitch:satin_column="True"
+                 inkstitch:contour_underlay="True"
+                 inkstitch:pull_compensation_mm="0.3"
+                 inkstitch:reverse_rails="none"
+                 inkstitch:split_method="staggered"
+                 inkstitch:min_jump_stitch_length_mm="2"
+                 inkstitch:min_stitch_length_mm=".5"
+                 inkstitch:start_at_nearest_point="False"
+                 inkstitch:end_at_nearest_point="False" />
+              <path
+                 d="m 50.9188,-5.15228 10.1797,1.963 -7.8514,1.962"
+                 style="fill:none;stroke:#f4f4f4;stroke-width:1px;stroke-dasharray:3, 1"
+                 inkstitch:running_stitch_length_mm="2.0"
+                 inkstitch:running_stitch_tolerance_mm="0.2"
+                 id="path20"
+                 sodipodi:nodetypes="ccc"
+                 inkstitch:min_stitch_length_mm=".5"
+                 inkstitch:min_jump_stitch_length_mm="2" />
+              <path
+                 id="path21"
+                 style="display:inline;fill:none;stroke:#f4f4f4;stroke-width:1px"
+                 d="m 53.247,-1.22728 -1.1955,-3.977 m 20.7385,3.977 -2.4037,-4.807 m -22.3965,2.917 h 31.73"
+                 sodipodi:nodetypes="cccccc"
+                 inkstitch:satin_column="True"
+                 inkstitch:contour_underlay="True"
+                 inkstitch:pull_compensation_mm="0.3"
+                 inkstitch:reverse_rails="none"
+                 inkstitch:split_method="staggered"
+                 inkstitch:min_jump_stitch_length_mm="2"
+                 inkstitch:min_stitch_length_mm=".5"
+                 inkstitch:start_at_nearest_point="False"
+                 inkstitch:end_at_nearest_point="False" />
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
